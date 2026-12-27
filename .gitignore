@@ -1,4 +1,7 @@
 node_modules
 sample-object.js
 /js/game
+!.env.example
+!.env.sample
+!.env.template
 config.bat
